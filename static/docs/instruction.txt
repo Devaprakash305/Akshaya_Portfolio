@@ -1,0 +1,4 @@
+INSTRUCTIONS FOR RESUME DOWNLOAD:
+1. Place your professional resume/CV in this folder.
+2. Rename your file to "resume.pdf".
+3. The portfolio website is configured to download this file when visitors click the "Download CV" button.
